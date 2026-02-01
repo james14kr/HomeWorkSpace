@@ -1,0 +1,154 @@
+.container{
+    margin: 0;
+    padding: 0;
+}
+
+.menu{
+    width: 100%;
+    margin: auto;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.menu li:hover{
+    color: orange;
+}
+
+.menu a{
+    /* 부모 색상 그대로 */
+    color: inherit;
+    /* 밑줄 제거 */
+    text-decoration: none;
+}
+
+.menu input{
+    padding: 6px 10px;
+}
+
+.search{
+    position: relative;
+    width: 200px;
+}
+
+.search input{
+    width: 100%;
+    padding: 8px 0px 8px 10px;
+    font-size: 14px;
+}
+
+.search i{
+    position: absolute;
+    right: 2px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: orange;
+}
+
+.section1{
+    height: 400px;
+    background-image: url(slide1.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section1 div{
+    text-align: center;
+    color: white;
+}
+
+.section1 h1{
+    font-size: 2rem;
+    color: orange;
+}
+
+.section1 button{
+    padding: 12px 25px;
+    border: none;
+    background-color: orange;
+    color: white;
+    cursor: pointer;
+}
+
+.section2{
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.section2 img{
+    margin-bottom: 50px;
+}
+
+
+.section2List{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.feature{
+    width: 200px;
+}
+
+.section2List i{
+    width: 80px;
+    height: 80px;
+    border: 10px solid orange;
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: orange;
+    margin-bottom: 15px;
+}
+
+.section3{
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.section3 img{
+    margin-bottom: 50px;
+}
+
+.section3List{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.imgCard{
+    width: 300px;
+    position: relative;
+}
+
+.imgCard img{
+    width: 100%;
+}
+
+.text{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    text-align: left;
+    margin-bottom: 10px;
+    padding: 0px 10px;
+}
+
+.text span{
+    font-size: 14px;
+}
